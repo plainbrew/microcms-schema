@@ -38,7 +38,7 @@
     "prepare": "pnpm run build"
   },
   "devDependencies": {
-    "@types/node": "^24.10.9",
+    "@types/node": "^24.19.5",
     "typescript": "^7.1.2",
     "vitest": "^5.1.2",
     "zod": "^4.6.7"
